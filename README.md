@@ -17,6 +17,8 @@
   | `apihub_call` | Make a paid API call through the proxy (debits credits) |
   | `apihub_search_external` | Search the external x402 catalog |
   | `apihub_call_external` | Call any external x402 API via credits |
+  | `apihub_read_content` | Fetch and parse a web page through a paid content gateway |
+  | `apihub_topup` | Get payment instructions to top up your credit balance |
   | `apihub_balance` | Check your credit balance and spending history |
 
   ## Quick start
@@ -55,8 +57,10 @@
 
   ## Learn more
 
-  - Documentation: https://apihub.io/docs
-  - Provider onboarding: https://apihub.io/providers
+  - MCP documentation: https://apihub.io/docs/agents/mcp
+  - CLI documentation: https://apihub.io/docs/agents/cli
+  - Full docs: https://apihub.io/docs
+  - Provider onboarding: https://apihub.io/docs/providers/onboarding
   - Base x402 protocol: https://x402.org
 
   ## License
