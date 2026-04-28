@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.apihubio/mcp-server",
+  "description": "APIHub MCP server - discover and call paid APIs with USDC credits. No wallet, no gas, no per-provider SDKs.",
+  "repository": {
+    "url": "https://github.com/apihubio/mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "transport": "streamable-http",
+      "url": "https://mcp.apihub.io/mcp"
+    }
+  ]
+}
